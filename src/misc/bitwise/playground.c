@@ -1,7 +1,7 @@
 #include <stdint.h>
 #include <stdio.h>
 
-static void print_binary(uint8_t reg) {
+static void print_binary(const uint8_t reg) {
   // iterate over bits
   for (int i = 7; i >= 0; i--) {
     int bit = (reg >> i) & 1; // get bit
