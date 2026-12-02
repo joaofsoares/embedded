@@ -7,12 +7,12 @@ void setUp(void) {}
 void tearDown(void) {}
 
 static void test_one(void) {
-  uint32_t actual = extract_field(0b10110110011100000000000000000000, 28, 4);
+  const uint32_t actual = extract_field(0b10110110011100000000000000000000, 28, 4);
   TEST_ASSERT_EQUAL(0b1011, actual);
 }
 
 static void test_two(void) {
-  uint32_t actual = extract_field(0b00000000000000000000000011111111, 0, 8);
+  const uint32_t actual = extract_field(0b00000000000000000000000011111111, 0, 8);
   TEST_ASSERT_EQUAL(0b11111111, actual);
 }
 

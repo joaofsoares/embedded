@@ -1,10 +1,10 @@
 #include <stdint.h>
 #include <stdio.h>
 
-void print_binary(uint8_t val) {
+static void print_binary(uint8_t reg) {
   // iterate over bits
   for (int i = 7; i >= 0; i--) {
-    int bit = (val >> i) & 1; // get bit
+    int bit = (reg >> i) & 1; // get bit
     printf("%d", bit);
   }
   printf("\n");
