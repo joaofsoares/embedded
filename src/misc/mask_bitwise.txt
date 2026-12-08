@@ -22,6 +22,9 @@ Hexadecimal	Binary	Meaning
 0x03F               6 bits set
 0xFF	1111 1111	8 bits set
 
+converting length to mask
+mask = (1U << len) - 1
+
 Decimal	Hex	16-bit Binary	32-bit Binary
 0	0x00	0000000000000000	00000000000000000000000000000000
 1	0x01	0000000000000001	00000000000000000000000000000001
