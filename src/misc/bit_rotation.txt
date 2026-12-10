@@ -42,3 +42,20 @@ for (int i = 0; i < 8; i++) {
     byte = (byte << 1) | (byte >> 7);
     byte &= 0xFF;
 }
+
+1. Count Set Bits (also called Hamming Weight)
+
+What it means: Count how many 1s are present in the binary form of a number.
+
+Example:
+
+uint8_t val = 0b11010100 → There are 4 set bits → Output = 4
+
+Efficient loop:
+
+int count = 0;
+while (val) {
+    count += (val & 1);
+    val >>= 1;
+}
+
