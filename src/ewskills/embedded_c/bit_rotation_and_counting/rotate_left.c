@@ -1,8 +1,6 @@
 #include <stdint.h>
 
+// because i am using uint8_t as return type, i dont need limit it using mask
 uint8_t rotate_left(const uint8_t reg, const uint8_t n) {
-  uint8_t new_reg = (reg << n) | (reg >> (8 - n));
-  new_reg &= 0xFF;
-
-  return new_reg;
+  return (reg << n) | (reg >> (8 - n));
 }
