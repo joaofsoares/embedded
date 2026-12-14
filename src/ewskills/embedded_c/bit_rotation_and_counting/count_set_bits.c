@@ -2,9 +2,10 @@
 
 int countSetBits(unsigned int reg) {
   int cnt = 0;
+
   while (reg) {
-    cnt += reg & 1;
-    reg >>= 1;
+    reg &= (reg - 1);
+    cnt++;
   }
 
   return cnt;
