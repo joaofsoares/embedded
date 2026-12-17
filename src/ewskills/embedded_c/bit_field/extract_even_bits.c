@@ -1,7 +1,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-uint32_t extract_even_bits(const uint32_t reg) {
+static uint32_t extract_even_bits(const uint32_t reg) {
   uint32_t new_reg = 0;
   size_t new_reg_pos = 0;
 

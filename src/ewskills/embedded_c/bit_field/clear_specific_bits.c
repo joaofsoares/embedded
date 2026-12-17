@@ -1,9 +1,8 @@
 #include <stdint.h>
-#include <stdio.h>
 
 #define CLEAR_BIT(reg, position, mask) (reg &= ~(mask << position))
 
-uint8_t get_mask(uint8_t len) {
+static uint8_t get_mask(uint8_t len) {
   switch (len) {
   case 1:
     return 0x01;
@@ -18,7 +17,7 @@ uint8_t get_mask(uint8_t len) {
   }
 }
 
-uint32_t clear_bits(uint32_t reg, uint8_t pos, uint8_t len) {
+static uint32_t clear_bits(uint32_t reg, uint8_t pos, uint8_t len) {
   CLEAR_BIT(reg, pos, get_mask(len));
   return reg;
 }

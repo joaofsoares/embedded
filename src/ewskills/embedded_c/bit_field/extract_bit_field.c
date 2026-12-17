@@ -1,6 +1,6 @@
 #include <stdint.h>
 
-uint8_t get_mask(uint8_t len) {
+static uint8_t get_mask(uint8_t len) {
   switch (len) {
   case 1:
     return 0x01;
@@ -15,6 +15,6 @@ uint8_t get_mask(uint8_t len) {
   }
 }
 
-uint32_t extract_field(uint32_t reg, uint8_t pos, uint8_t len) {
+static uint32_t extract_field(uint32_t reg, uint8_t pos, uint8_t len) {
   return (reg >> pos) & get_mask(len);
 }

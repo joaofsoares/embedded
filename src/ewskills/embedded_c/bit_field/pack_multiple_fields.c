@@ -23,7 +23,7 @@
     reg |= ((status & 0x003F) << 10U);                                         \
   } while (0)
 
-uint16_t pack_register(uint8_t mode, uint8_t speed, uint8_t status) {
+static uint16_t pack_register(uint8_t mode, uint8_t speed, uint8_t status) {
   uint16_t reg = 0;
 
   SET_MODE(reg, mode);

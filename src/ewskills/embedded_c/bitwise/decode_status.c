@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-char *get_human_readable(size_t bit) {
+static char *get_human_readable(size_t bit) {
   switch (bit) {
   case 0:
     return "Power On";
@@ -25,7 +25,7 @@ char *get_human_readable(size_t bit) {
   return "";
 }
 
-char *decode_status(uint8_t status_reg) {
+static char *decode_status(uint8_t status_reg) {
   char *str = malloc(255);
 
   for (size_t i = 0; i < 8; i++) {

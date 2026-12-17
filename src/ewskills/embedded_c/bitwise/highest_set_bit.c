@@ -1,6 +1,6 @@
 #include <stdint.h>
 
-uint16_t highest_set_bit(uint16_t reg) {
+static uint16_t highest_set_bit(uint16_t reg) {
   uint16_t result = 0;
 
   while (reg != 0) {

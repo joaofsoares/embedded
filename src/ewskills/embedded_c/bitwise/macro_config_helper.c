@@ -32,7 +32,7 @@
     reg &= ~(0x03 << 6);                                                       \
   } while (0)
 
-uint16_t build_register(uint8_t enable, uint8_t mode, uint8_t speed) {
+static uint16_t build_register(uint8_t enable, uint8_t mode, uint8_t speed) {
   uint16_t reg;
 
   ENABLE(reg, enable);

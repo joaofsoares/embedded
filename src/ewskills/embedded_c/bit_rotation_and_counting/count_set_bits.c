@@ -1,6 +1,4 @@
-#include <stdio.h>
-
-int countSetBits(unsigned int reg) {
+static int countSetBits(unsigned int reg) {
   int cnt = 0;
 
   while (reg) {

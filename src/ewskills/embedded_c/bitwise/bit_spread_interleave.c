@@ -1,7 +1,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-uint16_t spread_bits(const uint8_t val) {
+static uint16_t spread_bits(const uint8_t val) {
   uint16_t bit;
 
   size_t original_cnt = 0;
