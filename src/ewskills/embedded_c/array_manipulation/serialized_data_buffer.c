@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-char *build_packet(uint8_t command, uint16_t value, uint8_t status,
+static char *build_packet(uint8_t command, uint16_t value, uint8_t status,
                    uint32_t checksum) {
 
   char *str = (char *)malloc(255);

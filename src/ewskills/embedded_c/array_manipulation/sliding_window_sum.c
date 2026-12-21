@@ -6,7 +6,7 @@
 #define SIZE 255
 
 static char *sliding_window_sum(const int arr[], int n, int k) {
-  char *str = malloc(SIZE);
+  char *str = (char*) malloc(SIZE);
   if (str == NULL) {
     return NULL;
   }
